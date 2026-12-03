@@ -1202,3 +1202,4 @@ fecha_hora,ciudad,temperatura_c,sensacion_c,temp_min_c,temp_max_c,humedad_porc,v
 2026-12-01T10:35:42.114271,Santa Cruz de Tenerife,21.38,21.64,20.42,22.12,79,6.444,cielo claro,28.4636,-16.2518,5,10000,0.0,0.0
 2026-12-02T01:45:21.438517,Santa Cruz de Tenerife,18.46,18.63,17.67,19.4,87,7.416,nubes dispersas,28.4636,-16.2518,40,10000,0.0,0.0
 2026-12-02T17:22:52.045170,Santa Cruz de Tenerife,20.86,21.04,19.95,21.63,78,11.124,nubes dispersas,28.4636,-16.2518,40,10000,0.0,0.0
+2026-12-03T06:42:14.619958,Santa Cruz de Tenerife,18.06,18.22,17.27,18.85,88,7.416,nubes dispersas,28.4636,-16.2518,40,10000,0.0,0.0
