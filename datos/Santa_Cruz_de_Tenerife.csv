@@ -1241,3 +1241,4 @@ fecha_hora,ciudad,temperatura_c,sensacion_c,temp_min_c,temp_max_c,humedad_porc,v
 2026-12-19T11:43:50.932118,Santa Cruz de Tenerife,21.74,22.03,20.98,22.12,79,14.832,lluvia ligera,28.4636,-16.2518,40,10000,0.19,0.0
 2026-12-19T18:12:25.635416,Santa Cruz de Tenerife,19.89,20.18,18.78,20.9,86,12.96,algo de nubes,28.4636,-16.2518,20,10000,0.0,0.0
 2026-12-20T00:40:18.881694,Santa Cruz de Tenerife,19.4,19.85,18.23,20.34,94,18.503999999999998,lluvia moderada,28.4636,-16.2518,100,1700,0.51,0.0
+2026-12-20T11:52:25.125670,Santa Cruz de Tenerife,19.62,19.86,18.76,20.05,85,9.251999999999999,llovizna ligera,28.4636,-16.2518,75,10000,0.0,0.0
