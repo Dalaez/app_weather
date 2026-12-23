@@ -1192,3 +1192,4 @@ fecha_hora,ciudad,temperatura_c,sensacion_c,temp_min_c,temp_max_c,humedad_porc,v
 2026-12-22T20:18:01.018481,Llinars del Vallès,10,8.96,8.69,11.12,41,8.316,cielo claro,41.6365,2.395,2,10000,0.0,0.0
 2026-12-23T02:03:47.892679,Llinars del Vallès,8.44,7.23,5,9.36,44,7.812,cielo claro,41.6365,2.395,6,10000,0.0,0.0
 2026-12-23T13:24:35.274892,Llinars del Vallès,13.5,12.08,12.3,14.36,45,8.28,muy nuboso,41.6365,2.395,72,10000,0.0,0.0
+2026-12-23T19:52:06.091445,Llinars del Vallès,10.65,9,8.33,11.03,47,2.52,nubes dispersas,41.6365,2.395,38,10000,0.0,0.0
