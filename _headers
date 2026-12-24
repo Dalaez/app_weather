@@ -13,4 +13,5 @@
 /embed.html
   Access-Control-Allow-Origin: *
   Content-Security-Policy: frame-ancestors *;
+  X-Robots-Tag: noindex, nofollow
   Cache-Control: public, max-age=1800
