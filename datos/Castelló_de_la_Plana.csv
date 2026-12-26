@@ -1259,3 +1259,4 @@ fecha_hora,ciudad,temperatura_c,sensacion_c,temp_min_c,temp_max_c,humedad_porc,v
 2026-12-25T13:21:58.814072,Castelló de la Plana,24.71,24.07,24.71,24.71,32,4.14,nubes dispersas,39.9864,-0.0375,27,10000,0.0,0.0
 2026-12-25T19:39:19.528426,Castelló de la Plana,15.27,13.87,15.27,15.27,39,5.22,muy nuboso,39.9864,-0.0375,71,10000,0.0,0.0
 2026-12-26T02:08:53.271243,Castelló de la Plana,13.05,11.45,13.05,13.05,40,4.86,cielo claro,39.9864,-0.0375,2,10000,0.0,0.0
+2026-12-26T12:41:13.793076,Castelló de la Plana,23.05,22.32,23.05,23.05,35,5.904,cielo claro,39.9864,-0.0375,2,10000,0.0,0.0
